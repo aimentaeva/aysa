@@ -1,0 +1,17 @@
+/* Keep the problem chapter legible over the moving pearl. */
+#problem{width:min(1060px,92%);isolation:isolate;top:48%;color:#20283f}
+#problem:before{content:'';position:absolute;z-index:-1;inset:-130px -12%;background:radial-gradient(ellipse at center,#ffffffda 0%,#ffffff8a 36%,#ffffff18 65%,transparent 77%);pointer-events:none}
+#problem h2{font-size:clamp(36px,5.3vw,76px);font-weight:550;line-height:1.05;letter-spacing:-.065em;text-shadow:0 2px 20px #ffffff80;margin:0}
+#problem h2 span{display:block;color:#4F66C2;margin-top:4px}
+#problem p{color:#3d4e70;max-width:560px;font-size:clamp(16px,1.45vw,21px);line-height:1.6;text-shadow:0 1px 18px #fff;margin:18px auto 0}
+.problem-kicker{display:inline-flex;align-items:center;gap:8px;letter-spacing:.17em;text-transform:uppercase;font-size:12px;font-weight:600;color:#4F66C2;margin-bottom:23px}
+.problem-kicker:before,.problem-kicker:after{content:'';width:32px;height:1px;background:#93A7D8}
+.problem-journey{display:flex;align-items:center;justify-content:center;gap:14px;margin:36px auto 0;max-width:510px;color:#43577c;font-size:13px;font-weight:600;letter-spacing:.035em}
+.problem-journey span{white-space:nowrap;display:flex;align-items:center;gap:8px}
+.problem-journey span:before{content:'';width:8px;height:8px;border:1px solid #93A7D8;border-radius:50%;background:#f8faff;box-shadow:0 0 8px #93a7d855}
+.problem-journey i{position:relative;height:1px;flex:1;max-width:100px;background:linear-gradient(90deg,#93A7D8,#93A7D866);overflow:visible}
+.problem-journey i:after{content:'';position:absolute;top:-2px;width:35%;height:5px;border-radius:8px;background:linear-gradient(90deg,transparent,#fff,transparent);box-shadow:0 0 9px #93a7d8;animation:journey-light 3s ease-in-out infinite}
+@keyframes journey-light{0%{transform:translateX(-10%);opacity:0}25%,75%{opacity:1}100%{transform:translateX(220%);opacity:0}}
+.problem-journey b{font-size:11px;font-weight:500;color:#627594}
+@media(max-width:760px){#problem:before{inset:-85px -12%}#problem h2{font-size:clamp(34px,9vw,60px)}.problem-journey{gap:7px;font-size:11px;margin-top:24px}.problem-journey i{max-width:36px}.problem-kicker{margin-bottom:14px;font-size:10px}.problem-journey b{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.problem-journey i:after{animation:none}}

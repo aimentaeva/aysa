@@ -1,0 +1,7 @@
+:root{--aysa-light:#E2E4F2;--aysa-blue:#93A7D8;--aysa-indigo:#4F66C2;--aysa-pearl:#EAE0C8;--aysa-rose:#F2C2C2;--aysa-lilac:#BE9ECC}
+.acid,.violet{background:var(--aysa-indigo);border-color:var(--aysa-indigo);color:#fff}
+.acid:hover,.violet:hover{background:#3c50a5;border-color:#3c50a5;color:white}
+.stage{background:var(--aysa-light)}
+.stage:before{background:radial-gradient(ellipse at 50% 90%,#fff9 0,transparent 58%),radial-gradient(ellipse at 25% 20%,#f9faff 0,transparent 65%)}
+.visual{background:radial-gradient(ellipse at 40% 75%,#b9c9eb,var(--aysa-light) 45%,#f6f7fb 90%)}
+.cta{background:radial-gradient(ellipse at 50% 110%,var(--aysa-blue) 0,var(--aysa-light) 46%,#f7f8fc 78%)}
